@@ -1,0 +1,7 @@
+run,requests,policy,assign,n,errors,hit_%,exp_hit_%,fwd_%,hot_%,lat_mean_s,lat_p90_s,infer_mean_s,uncached_tok
+gsp_uniform_routed,sglang_gsp_big.csv,cache_aware,round_robin,4096,0,34.0,37.9,30.0,25.9,0.0782,0.0867,0.0774,0
+gsp_uniform_self,sglang_gsp_big.csv,self,round_robin,4096,0,9.5,9.5,0.0,25.0,0.0864,0.091,0.0834,0
+gsp_zipf_routed,sglang_gsp_big_zipf.csv,cache_aware,round_robin,4096,0,73.2,74.4,58.9,39.1,0.0751,0.0864,0.0743,0
+gsp_zipf_self,sglang_gsp_big_zipf.csv,self,round_robin,4096,0,48.3,48.4,0.0,25.0,0.0797,0.0898,0.079,0
+mmlu_routed,requests.csv,cache_aware,round_robin,13757,0,70.9,73.6,70.9,27.9,0.0115,0.0134,0.0103,0
+mmlu_self,requests.csv,self,round_robin,13757,0,29.8,31.2,0.0,25.0,0.0125,0.0157,0.0116,0
